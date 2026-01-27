@@ -16,19 +16,7 @@ Here are some ideas to get you started:
 
 ![Header](https://github.com/ASak1104/ASak1104/assets/31983961/1b4da5e7-de95-4f88-a2fe-d0d7ed5ea99a)
 
-<p align='center'>
-  <a href="mailto:khw56184@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=Gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/asak1104/">
-    <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat&logo=LinkedIn&logoColor=white" />
-  </a>
-  <!--
-  <a href="https://drive.google.com/file/d/10AkIzDm6yRkaFUqDXhBXa8bfK-R0AR2V/view?usp=sharing">
-    <img src="https://img.shields.io/badge/Portfolio-orange?logo=orange&logoColor=white">
-  </a>
-  -->
-</p>
+<p align="center"><a href="mailto:khw56184@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=Gmail&logoColor=white" /></a> <a href="https://www.linkedin.com/in/asak1104/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat&logo=LinkedIn&logoColor=white" /></a> <img src="https://komarev.com/ghpvc/?username=ASak1104&label=View&abbreviated=true&color=brightgreen" /></p>
 
 
 <!-- ### Hi 👋 I'm ASak1104 -->
