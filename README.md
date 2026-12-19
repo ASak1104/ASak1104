@@ -24,8 +24,8 @@ Here are some ideas to get you started:
 ### 💬 About Me
 ---
 
-<a href="https://solved.ac/khw56184/" width="50%">
-  <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=khw56184" align="right">
+<a href="https://solved.ac/codingmon" width="50%">
+  <img src="https://mazassumnida.wtf/api/v2/generate_badge?handle=codingmon" align="right">
 </a>
 
 - 🎓 **KOOKMIN UNIV.** Bachelor of Software (GPA 4.39 / 4.5)
